@@ -1,4 +1,4 @@
-# takoyaki
+# FinalProject
 ルンバのApiを使ってArduinoやROSで動かしてみようというリポジトリです。
 
 # Document
