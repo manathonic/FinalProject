@@ -1,4 +1,4 @@
-# BadApple
+# symmet
 ルンバのApiを使ってArduinoやROSで動かしてみようというリポジトリです。
 
 # Document
