@@ -1,4 +1,4 @@
-# lotzlife
+# takoyaki
 ルンバのApiを使ってArduinoやROSで動かしてみようというリポジトリです。
 
 # Document
