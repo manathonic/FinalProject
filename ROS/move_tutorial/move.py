@@ -1,5 +1,9 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
+
+# Reference sites
+# https://demura.net/robot/hard/20101.html
+
 import rospy
 from geometry_msgs.msg import Twist
 
