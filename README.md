@@ -1,4 +1,4 @@
-# symmet
+# lotzlife
 ルンバのApiを使ってArduinoやROSで動かしてみようというリポジトリです。
 
 # Document
